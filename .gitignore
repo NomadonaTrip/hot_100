@@ -1,0 +1,9 @@
+client_id.txt
+client_secret.txt
+.env
+page.md
+page.py
+browser.json
+spotipy/
+.venv/
+.idea/
